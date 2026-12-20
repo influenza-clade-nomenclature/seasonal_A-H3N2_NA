@@ -1,3 +1,7 @@
+# 2026-12-20
+- remove T1409C from the definition of the B.3 founder as it makes it a child of B.4 and there are some B.3s with the ancestral state.
+
+
 # 2026-11-17
 - Alias B.4.2.2 as C
 - Define subclades
